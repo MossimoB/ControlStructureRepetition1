@@ -1,10 +1,9 @@
+import org.junit.jupiter.api.Assertions;
 import org.mossimo.Main;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.DisplayName;
-
-
-import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Assertions.*;
 
 public class MainTest {
 
@@ -26,6 +25,7 @@ public class MainTest {
         String str = "hello";
         int expected = 2;
         int actual = Main.countVowels(str);
+
         Assertions.assertEquals(expected, actual);
     }
 
@@ -35,6 +35,7 @@ public class MainTest {
         String str = "hello";
         int expected = 2;
         int actual = Main.countVowels(str);
+
         Assertions.assertEquals(expected, actual);
     }
 
